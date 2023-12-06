@@ -9,9 +9,11 @@ Ik heb gezocht naar een alternatief voor schetsen op papier. Ik heb research ged
 # Wireflow
 
 **Mijn eerste wireflow design:**
+
 ![wireframe handfoot](https://github.com/nadirelm/fix-the-flow-interactive-website/assets/89882216/906fd6f7-d847-4399-b37a-6a94f0fe3af5)
 
 **Mijn tweede wireflow design na feedback van Rik:**
+
 ![wireframe handfoot-2](https://github.com/nadirelm/fix-the-flow-interactive-website/assets/89882216/28275fe9-eb2d-4934-a078-2777115bf8dd)
 
 
