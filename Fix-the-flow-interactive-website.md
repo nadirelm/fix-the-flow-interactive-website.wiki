@@ -14,6 +14,6 @@ Ik heb gezocht naar een alternatief voor schetsen op papier. Ik heb research ged
 
 **Mijn tweede wireflow design na feedback van Rik:**
 
-![wireframe handfoot-2](https://github.com/nadirelm/fix-the-flow-interactive-website/assets/89882216/28275fe9-eb2d-4934-a078-2777115bf8dd)
+![wireframe handfoot-3](https://github.com/nadirelm/fix-the-flow-interactive-website/assets/89882216/192c3ccb-6baa-4a19-b766-bf6826968e62)
 
 
