@@ -21,8 +21,17 @@ Al deze punten zijn inmiddels aangepakt en kan worden teruggezien in de wiki.
 
 Rick en Daan hebben mij feedback gegeven over mijn HTML en JavaScript.
 
+**Feedback van Rick**
+
 Kijk of je i.p.v van het gebruik van meerdere buttons, 1 button kan gebruiken waarop je een active class kan zetten en die dan gaat togglen. Op die button kan je ook de tekst veranderen als je er op zou klikken.
 
 Zo verminder je het gebruik van teveel JS waardoor de performance beter wordt en hoef je ook niet inline JS te zetten om de website te reloaden.
 
 Voor de rest vind ik dat je een goede interactie heb gemaakt! Ziet er leuk uit.
+
+**Feedback van Daan**
+
+Kijk of je je hier steeds aan dezelfde regels kunt houden.
+(https://github.com/nadirelm/fix-the-flow-interactive-website/blob/main/resources/script/microInteraction.js#L1C1-L3C61)
+
+Kijk wel of je misschien nog wat comments kunt toevoegen waar in je uitlegt wat de code betekent of waar deze voor is.
