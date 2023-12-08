@@ -5,7 +5,7 @@ Ik heb feedback gevraagd aan de tweedejaars, zodat ik hierover een reflectie kan
 
 **Feedback Rick 6-12-2023**
 
-Rik heeft mijn wireframe bekeken en heeft een issue aangemaakt. Hij vond het goed, maar mijn wireframe was nog niet compleet.
+Rick heeft mijn wireframe bekeken en heeft een issue aangemaakt. Hij vond het goed, maar mijn wireframe was nog niet compleet.
 
 * Het is nu niet echt duidelijk is wat precies de doelgroep is van jouw website. Er staat nu "user" wat vrij breed is, kan dit specifieker?
 
@@ -16,3 +16,13 @@ Rik heeft mijn wireframe bekeken en heeft een issue aangemaakt. Hij vond het goe
 Voor de rest vind ik dat je goed de interacties aangeeft met de hand iconen, kleuren en de beschrijving die je er bij hebt geschreven waardoor het duidelijk is wat de state is.
 
 Al deze punten zijn inmiddels aangepakt en kan worden teruggezien in de wiki.
+
+**Feedback Rick 8-12-2023**
+
+Rick en Daan hebben mij feedback gegeven over mijn HTML en JavaScript.
+
+Kijk of je i.p.v van het gebruik van meerdere buttons, 1 button kan gebruiken waarop je een active class kan zetten en die dan gaat togglen. Op die button kan je ook de tekst veranderen als je er op zou klikken.
+
+Zo verminder je het gebruik van teveel JS waardoor de performance beter wordt en hoef je ook niet inline JS te zetten om de website te reloaden.
+
+Voor de rest vind ik dat je een goede interactie heb gemaakt! Ziet er leuk uit.
