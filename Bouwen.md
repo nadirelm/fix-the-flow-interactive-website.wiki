@@ -64,7 +64,64 @@ De formulierpagina:
 
 </html>
 ```
+**CSS**
 
+```
+/*google font*/
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap');
+
+/*reset*/
+*{
+    font-family: 'Lato', sans-serif;
+    padding: 0;
+    margin: 0;
+}
+p{
+    color: #414141;
+}
+input{
+    font-size: 18px;
+    width: 100%;
+    height: 50px;
+    border-radius: 8px;
+    border: 1px solid #000;
+    margin: 5px 0 10px 0;
+}
+button{
+    font-size: 18px;
+    cursor: pointer;
+    width: 100%;
+    height: 50px;
+    border-radius: 8px;
+    border: none;
+    color: #ffffff;
+    background-color: #97d078;
+    margin: 10px 0 10px 0;
+}
+header{
+    border-bottom: 1px solid #e3e3e3;
+}
+.header-title{
+}
+.hidden{
+    display: none;
+}
+.container{
+    max-width: 600px;
+    padding: 5px;
+}
+.container-img{
+    margin: 10px 0 10px 0;
+    max-width: 600px;
+    width: 100%;
+    border-radius: 8px;
+}
+.menu-btn{
+    font-size: 50px;
+    vertical-align: middle;
+    margin: 5px;
+}
+```
 
 **JavaScript**
 
