@@ -5,7 +5,7 @@ Ik heb feedback gevraagd aan de tweedejaars, zodat ik hierover een reflectie kan
 
 **Feedback Rick 6-12-2023**
 
-Rik heeft mijn wireframe bekeken en heeft een issue aangemaakt in mijn GitHub rep. Hij vond het goed, maar mijn wireframe was nog niet compleet.
+Rik heeft mijn wireframe bekeken en heeft een issue aangemaakt. Hij vond het goed, maar mijn wireframe was nog niet compleet.
 
 * Het is nu niet echt duidelijk is wat precies de doelgroep is van jouw website. Er staat nu "user" wat vrij breed is, kan dit specifieker?
 
