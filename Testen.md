@@ -17,7 +17,7 @@ Voor de rest vind ik dat je goed de interacties aangeeft met de hand iconen, kle
 
 Al deze punten zijn inmiddels aangepakt en kan worden teruggezien in de wiki.
 
-**Feedback Rick 8-12-2023**
+**Feedback Rick & Daan 8-12-2023**
 
 Rick en Daan hebben mij feedback gegeven over mijn HTML en JavaScript.
 
