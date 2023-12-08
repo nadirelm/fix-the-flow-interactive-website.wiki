@@ -16,7 +16,7 @@ De formulierpagina:
 
 **HTML**
 
-
+```
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -63,16 +63,8 @@ De formulierpagina:
 <script src="resources/script/microInteraction.js"></script>
 
 </html>
+```
 
 
 **JavaScript**
 
-const calcBtn = document.getElementById('calcBtn');
-const conImg = document.querySelector('.container-img');
-const calcForm = document.querySelector('.calculator-form');
-
-calcBtn.addEventListener("click", function(){
-    conImg.classList.toggle('hidden');
-    calcBtn.classList.toggle('hidden');
-    calcForm.classList.toggle('hidden');
-})
