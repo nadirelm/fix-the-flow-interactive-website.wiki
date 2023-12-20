@@ -144,3 +144,9 @@ calcBtn.addEventListener("click", function(){
 Ik heb verder gebouwd en heb er een stappen formulier aan toegevoegd. Dit formulier laat zien bij welke stap je bent en is gemaakt met behulp van JavaScript. Je kan ook van tevoren zien welke onderwerpen het zijn boven de stappen.
 
 <img width="430" alt="Scherm­afbeelding 2023-12-20 om 11 10 16" src="https://github.com/nadirelm/fix-the-flow-interactive-website/assets/89882216/12f090f7-e3cf-49d1-834e-f0aff7c2fc06">
+
+**voorbeeld stap 2**
+
+<img width="430" alt="Scherm­afbeelding 2023-12-20 om 11 13 29" src="https://github.com/nadirelm/fix-the-flow-interactive-website/assets/89882216/542c7556-f606-4d32-b4a1-7d9f4c936ac3">
+
+
