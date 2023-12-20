@@ -55,5 +55,23 @@ De gebruiker heeft niet veel zin om het formulier in te vullen, maar door de vlo
 
 
 Ik heb het formulier laten testen door Rick laten test.
+Rik ziet dat het een footprint calculator is en vraagt waarom hij de vragen zou moeten antwoorden voor de footprint: dat is, omdat je gegevens verstuurd naar crossmarks die de gegevens gebruikt om er achter te komen hoeveel een bedrijf verbruikt. 
+Word de footprint berekend door het aantal personeel?
+-Ja dat is een van de vragen in het stappen formulier dat is noodzakelijk voor het eind resultaat.
+
+stap 2 contact info:
+Word ik ook gecontacteerd via de mail als ik deze informatie invul?
+Ja eventueel word je gecontacteerd met de gegevens die je inzend.
+
+stap 3 Uitstoot:
+Is er een groot verschil als de grootste uitstoot auto of bedrijfs energie is. of gaat het meer over de co2 in kilogram.
+- Alles wordt uiteindelijk berekent in c02. 
+
+Verzenden:
+Waarom staat er een password veld in de form.
+- dat is een fout en word gecorrigeerd.
+
+Wordt dit formulier verzonden naar crossmarks?
+Ja dit word verzonden naar Crossmarks om uiteindelijk een hand/footprint van je bedrijf te maken.
 
 
