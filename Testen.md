@@ -35,3 +35,13 @@ Kijk of je je hier steeds aan dezelfde regels kunt houden.
 (https://github.com/nadirelm/fix-the-flow-interactive-website/blob/main/resources/script/microInteraction.js#L1C1-L3C61)
 
 Kijk wel of je misschien nog wat comments kunt toevoegen waar in je uitlegt wat de code betekent of waar deze voor is.
+
+##Test fase 2 Stappen formulier
+User story: Gebruiker(werkenemer) moet een formulier kunnen invullen die overzichtelijke stappen weergeeft. Zo kan de werknemer zien welke onderwerpen er zullen aankomen.
+- De gebruiker moet onderwerpen van tevoren kunnen zien.
+- De gebruiker moet terug en vooruit kunnen gaan in het formulier.
+- Animaties voor vloeiende bewegingen.
+
+Ik heb het formulier laten testen door Rick laten test.
+
+
