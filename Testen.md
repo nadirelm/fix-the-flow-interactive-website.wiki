@@ -36,7 +36,8 @@ Kijk of je je hier steeds aan dezelfde regels kunt houden.
 
 Kijk wel of je misschien nog wat comments kunt toevoegen waar in je uitlegt wat de code betekent of waar deze voor is.
 
-##Test fase 2 Stappen formulier
+## Test fase 2 Stappen formulier
+
 User story: Gebruiker(werkenemer) moet een formulier kunnen invullen die overzichtelijke stappen weergeeft. Zo kan de werknemer zien welke onderwerpen er zullen aankomen.
 - De gebruiker moet onderwerpen van tevoren kunnen zien.
 - De gebruiker moet terug en vooruit kunnen gaan in het formulier.
