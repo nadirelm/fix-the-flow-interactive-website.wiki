@@ -43,6 +43,17 @@ User story: Gebruiker(werkenemer) moet een formulier kunnen invullen die overzic
 - De gebruiker moet terug en vooruit kunnen gaan in het formulier.
 - Animaties voor vloeiende bewegingen.
 
+Scenario's:
+De gebruiker moet onderwerpen van tevoren kunnen zien:
+De gebruiker is bij het invullen van het formulier benieuwd waar de volgende vragen over zullen gaan, hij kijkt dus naar de kopjes boven aan het formulier onder de cijfers. 
+
+De gebruiker moet terug en vooruit kunnen gaan in het formulier:
+De gebruiker heeft een fout gemaakt in het formulier en realiseert dat pas bij de laatste vraag hij klikt dan op de terugknop om zijn antwoord te corrigeren.
+
+Animaties voor vloeiende bewegingen:
+De gebruiker heeft niet veel zin om het formulier in te vullen, maar door de vloeiende animaties klikt de gebruiker toch door naar de volgende vraag.
+
+
 Ik heb het formulier laten testen door Rick laten test.
 
 
