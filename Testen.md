@@ -10,6 +10,8 @@ Ik heb feedback gevraagd aan de tweedejaars, zodat ik hierover een reflectie kan
 **Forms**
 
 **Zero state**
+De gebruiker komt op de voorpagina terecht waar een micro interactie knop zit en een pakkende tekst.
+
 ## Feedback
 
 **Feedback Rick 6-12-2023**
