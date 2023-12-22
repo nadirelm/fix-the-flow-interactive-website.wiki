@@ -1,10 +1,15 @@
 ## Inleiding
 Ik heb feedback gevraagd aan de tweedejaars, zodat ik hierover een reflectie kan schrijven.
 
-##Progressive disclosure
+## Progressive disclosure
 
+**Buttons**
 
+**Labels**
 
+**Forms**
+
+**Zero state**
 ## Feedback
 
 **Feedback Rick 6-12-2023**
